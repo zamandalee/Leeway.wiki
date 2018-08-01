@@ -52,6 +52,7 @@
 - ```has_many :users, through: :memberships, source: :user```
 - ```has_many :messages```
 
+
 ## ```messages```
 | Column Name | Data Type | Details                        |
 |:-----------:|-----------|--------------------------------|
