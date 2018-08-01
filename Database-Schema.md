@@ -11,3 +11,14 @@
 | updated_at      | datetime  | not null                  |
 - index on username, unique: true
 - index on session_token, unique: true
+
+## ```messages```
+| Column Name | Data Type | Details                        |
+|:-----------:|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| chat_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+- ```user_id``` references ```users```
+- ```chat_id``` references ```chat```
