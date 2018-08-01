@@ -9,12 +9,20 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-- index on username, unique: true
-- index on session_token, unique: true
+- index on ```username```, ```unique: true```
+- index on ```session_token```, ```unique: true```
 
 ## ```channels```
+| Column Name | Data Type | Details               |
+|:-----------:|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| private     | boolean   | not null              |
 
 ## ```direct_messages```
+| Column Name | Data Type | Details               |
+|:-----------:|-----------|-----------------------|
+| id          | integer   | not null, primary key |
 
 ## ```messages```
 | Column Name | Data Type | Details                        |
