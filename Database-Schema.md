@@ -29,8 +29,7 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | private     | boolean   | not null              |
-```
-- has_many :permissions
+- ```has_many :permissions
 - has_many :permitted_users, through: permissions, source: user
 - has_many :messages
 ```
