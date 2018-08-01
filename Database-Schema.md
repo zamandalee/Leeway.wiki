@@ -29,9 +29,9 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | private     | boolean   | not null              |
-- ```has_many :permissions
-- has_many :permitted_users, through: permissions, source: user
-- has_many :messages```
+- ```has_many :permissions```
+- ```has_many :permitted_users, through: permissions, source: user```
+- ```has_many :messages```
 
 
 ## ```memberships```
@@ -48,9 +48,9 @@
 | Column Name | Data Type | Details               |
 |:-----------:|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-- has_many :memberships
-- has_many :users, through: :memberships, source: :user
-- has_many :messages
+- ```has_many :memberships```
+- ```has_many :users, through: :memberships, source: :user```
+- ```has_many :messages```
 
 ## ```messages```
 | Column Name | Data Type | Details                        |
