@@ -31,8 +31,8 @@
 | private     | boolean   | not null              |
 - ```has_many :permissions
 - has_many :permitted_users, through: permissions, source: user
-- has_many :messages
-```
+- has_many :messages```
+
 
 ## ```memberships```
 |    Column Name    | Data Type | Details               |
