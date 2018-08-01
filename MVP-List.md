@@ -1,4 +1,4 @@
---Leeway--
+**Leeway**
 - Live chat
 - Channels
 - Direct Message
