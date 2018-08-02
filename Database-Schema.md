@@ -65,8 +65,6 @@
 | body        | text      | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
 | chat_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
 - ```user_id``` references ```users``` (belongs_to :user)
 - ```chat_id``` references either ```direct_messages``` or ```channels```
 
