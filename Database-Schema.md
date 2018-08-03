@@ -16,7 +16,7 @@
 | ```session_token```   | string    | not null, indexed, unique |
 - index on ```email```, ```unique: true```
 - index on ```session_token```, ```unique: true```
-- AWS host profile TBD
+- TBD: if AWS will host profile pictures, img_url unnecessary
 
 
 ## ```permissions``` (joins)
