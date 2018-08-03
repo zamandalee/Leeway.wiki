@@ -6,24 +6,24 @@
 - direct_messages
 
 ## ```users```
-|   Column Name   | Data Type | Details                   |
-|:---------------:|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| email           | string    | not null, indexed, unique |
-| display_name    | string    | not null                  |
-| img_url         | string    | not null                  |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
+|      Column Name      | Data Type | Details                   |
+|:---------------------:|-----------|---------------------------|
+| ```id```              | integer   | not null, primary key     |
+| ```email```           | string    | not null, indexed, unique |
+| ```display_name```    | string    | not null                  |
+| ```img_url```         | string    | not null                  |
+| ```password_digest``` | string    | not null                  |
+| ```session_token```   | string    | not null, indexed, unique |
 - index on ```username```, ```unique: true```
 - index on ```session_token```, ```unique: true```
 
 
 ## ```permissions``` (joins)
-| Column Name | Data Type | Details               |
-|:-----------:|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| channel_id  | integer   | not null              |
+|    Column Name    | Data Type | Details               |
+|:-----------------:|-----------|-----------------------|
+| ```id```          | integer   | not null, primary key |
+| ```user_id```     | integer   | not null              |
+| ```channel_id```  | integer   | not null              |
 - ```user_id``` references ```users``` (belongs_to :user)
 - ```channel_id``` references ```channels``` (belongs_to :channel)
 - index on ```[:user_id, :channel_id], unique: true1```
