@@ -29,47 +29,47 @@
 - index on ```[:user_id, :channel_id], unique: true1```
 
 ## ```channels```
-| Column Name | Data Type | Details               |
-|:-----------:|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| private     | boolean   | not null              |
+|    Column Name    | Data Type | Details               |
+|:-----------------:|-----------|-----------------------|
+| ```id```          | integer   | not null, primary key |
+| ```title```       | string    | not null              |
+| ```private```     | boolean   | not null              |
 - ```has_many :permissions```
 - ```has_many :permitted_users, through: permissions, source: user```
 - ```has_many :messages```
 
 
 ## ```memberships```
-|    Column Name    | Data Type | Details               |
-|:-----------------:|-----------|-----------------------|
-| id                | integer   | not null, primary key |
-| user_id           | integer   | not null              |
-| direct_message_id | integer   | not null              |
+|       Column Name       | Data Type | Details               |
+|:-----------------------:|-----------|-----------------------|
+| ```id```                | integer   | not null, primary key |
+| ```user_id```           | integer   | not null              |
+| ```direct_message_id``` | integer   | not null              |
 - ```user_id``` references ```users``` (```belongs_to :user```)
 - ```dm_id``` references ```direct_messages``` (```belongs_to :direct_messages```)
 - index on ```[:user_id, :dm_id], unique: true```
 
 ## ```direct_messages```
-| Column Name | Data Type | Details               |
-|:-----------:|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+|    Column Name    | Data Type | Details               |
+|:-----------------:|-----------|-----------------------|
+| ```id```          | integer   | not null, primary key |
 - ```has_many :memberships```
 - ```has_many :users, through: :memberships, source: :user```
 - ```has_many :messages```
 
 
 ## ```messages```
-| Column Name | Data Type | Details                        |
-|:-----------:|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| body        | text      | not null                       |
-| user_id     | integer   | not null, indexed, foreign key |
-| chat_id     | integer   | not null, indexed, foreign key |
+|    Column Name    | Data Type | Details                        |
+|:-----------------:|-----------|--------------------------------|
+| ```id```          | integer   | not null, primary key          |
+| ```body```        | text      | not null                       |
+| ```user_id```     | integer   | not null, indexed, foreign key |
+| ```chat_id```     | integer   | not null, indexed, foreign key |
 - ```user_id``` references ```users``` (belongs_to :user)
 - ```chat_id``` references either ```direct_messages``` or ```channels```
 
 ## included in all tables
-| Column Name | Data Type | Details  |
-|:-----------:|-----------|----------|
-| created_at  | datetime  | not null |
-| updated_at  | datetime  | not null |
+|    Column Name    | Data Type | Details  |
+|:-----------------:|-----------|----------|
+| ```created_at```  | datetime  | not null |
+| ```updated_at```  | datetime  | not null |
