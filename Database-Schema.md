@@ -14,8 +14,9 @@
 | ```img_url```         | string    | not null                  |
 | ```password_digest``` | string    | not null                  |
 | ```session_token```   | string    | not null, indexed, unique |
-- index on ```username```, ```unique: true```
+- index on ```email```, ```unique: true```
 - index on ```session_token```, ```unique: true```
+- AWS host profile TBD
 
 
 ## ```permissions``` (joins)
@@ -26,7 +27,7 @@
 | ```channel_id```  | integer   | not null              |
 - ```user_id``` references ```users``` (belongs_to :user)
 - ```channel_id``` references ```channels``` (belongs_to :channel)
-- index on ```[:user_id, :channel_id], unique: true1```
+- index on ```[:user_id, :channel_id], unique: true```
 
 ## ```channels```
 |    Column Name    | Data Type | Details               |
@@ -63,9 +64,9 @@
 |:-----------------:|-----------|--------------------------------|
 | ```id```          | integer   | not null, primary key          |
 | ```body```        | text      | not null                       |
-| ```user_id```     | integer   | not null, indexed, foreign key |
+| ```author_id```     | integer   | not null, indexed, foreign key |
 | ```chat_id```     | integer   | not null, indexed, foreign key |
-- ```user_id``` references ```users``` (belongs_to :user)
+- ```author_id``` references ```users``` (belongs_to :user)
 - ```chat_id``` references either ```direct_messages``` or ```channels```
 
 ## included in all tables
