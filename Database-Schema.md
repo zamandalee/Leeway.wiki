@@ -47,8 +47,8 @@
 | ```user_id```           | integer   | not null              |
 | ```direct_message_id``` | integer   | not null              |
 - ```user_id``` references ```users``` (```belongs_to :user```)
-- ```dm_id``` references ```direct_messages``` (```belongs_to :direct_messages```)
-- index on ```[:user_id, :dm_id], unique: true```
+- ```direct_message_id``` references ```direct_messages``` (```belongs_to :direct_messages```)
+- index on ```[:user_id, :direct_message_id], unique: true```
 
 ## ```direct_messages```
 |    Column Name    | Data Type | Details               |
