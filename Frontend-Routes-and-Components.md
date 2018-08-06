@@ -6,4 +6,21 @@ Components organized as follows:
     - main component
     - ```Footer```
 The following routes, defined in ```App```, will render components between ```NavBar``` and ```Footer```:
-- 
+```js
+- /
+  - Splash
+- /login
+  - SessionForm
+- /signup
+  - SessionForm
+- /workspace
+  - #general channel
+```
+- ```/channels```
+  - ```ChannelForm``` and ```ChannelIndex```
+- ```/channels/:id```
+  - channel show page
+- ```/directmessages/new```
+  - ```DirectMessageForm```
+- ```/directmessages/:id```
+  - directmessages show page
