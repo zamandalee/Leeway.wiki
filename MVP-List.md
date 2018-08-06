@@ -1,4 +1,5 @@
 ## **Leeway**
+Leeway is a clone of Slack, where real-time messaging allows collaboration and work to flow easily.
 ### 1. Hosting on Heroku (8/8/18, 1 day)
 ### 2. New account creation, login, and guest/demo login (8/7/18, 1 day)
 - Users can signup, login, logout
