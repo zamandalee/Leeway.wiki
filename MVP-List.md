@@ -18,7 +18,7 @@
 - Those users can create and delete DM's, maximum participating is 9 people
 - Those users can send messages in the DM
 ### 6. Teams or multi-person DM (8/15/18, 1.5 days)
-- Users can create direct messages with multiple people
+- Users can create direct messages with multiple people, with the same functionality as 2-people DM's
 ### 7. Production README (8/17/18, 0.5 day)
 
 ### 8. Bonus: Search Messages
