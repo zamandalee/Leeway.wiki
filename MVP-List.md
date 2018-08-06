@@ -10,12 +10,13 @@
 ### 4. Channels (8/12/18, 2 days)
 - Channels are visible in the NavBar
   - Users can only see channels they have permissions for
-- Those users can create and edit channels
+- Those users can create, edit, and delete channels
 - Those users can send messages in the channels
 ### 5. Direct Message(8/14/18, 1.5 days)
-- Direct messages are visible in the NavBar
-  - Users can only see direct messages they have memberships to
-- THose users can create and delete direct messages, maximum participating is 9 people
+- Direct messages (DM's) are visible in the NavBar
+  - Users can only see DM's they have memberships to
+- Those users can create and delete DM's, maximum participating is 9 people
+- Those users can send messages in the DM
 ### 6. Teams or multi-person DM (8/15/18, 1.5 days)
 - Users can create direct messages with multiple people
 ### 7. Production README (8/17/18, 0.5 day)
