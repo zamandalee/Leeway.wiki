@@ -1,8 +1,24 @@
 ## **Leeway**
-### Minimum Viable Product Features
-- Live chat
-- Channels
-- Direct Message
-- Teams or multi-person DM
-- Bonus: Search Messages
-- Bonus: Notifications
+### 1. Hosting on Heroku (8/8/18, 1 day)
+### 2. New account creation, login, and guest/demo login (8/7/18, 1 day)
+- Users can signup, login, logout
+- Users can use a demo login to try the site
+- Users can't use certain features without logging in (see channels, direct messages, etc.)
+### 3. Live chat (8/9/18, 3 days)
+- Logged in users can send and receive messages live
+- Logged in users can see who sent the message
+### 4. Channels (8/12/18, 2 days)
+- Channels are visible in the NavBar
+  - Users can only see channels they have permissions for
+- Those users can create and edit channels
+- Those users can send messages in the channels
+### 5. Direct Message(8/14/18, 2 days)
+- Direct messages are visible in the NavBar
+  - Users can only see direct messages they have memberships to
+- THose users can create and delete direct messages, maximum participating is 9 people
+### 6. Teams or multi-person DM (8/16/18, 2 days)
+- Users can create direct messages with multiple people
+### 7. Production README (8/18/18, 0.5 day)
+
+### 8. Bonus: Search Messages
+### 9. Bonus: Notifications
