@@ -7,28 +7,24 @@
         id: 2,
         email: 'apwb@dumbledore.com',
         display_name: 'Albus Dumbledore',
-        img_url: 'https://pixabay.com/en/hogwarts-harry-potter-magic-school-3476786/'
       },
 
       17: {
         id: 17,
         email: 'hpotter@hogwarts.com',
         display_name: 'Harry Potter',
-        img_url: 'https://pixabay.com/en/castle-sky-architecture-landscape-1176423/'
       },
 
       20: {
         id: 20,
         email: 'hgranger@hogwarts.com',
         display_name: 'Hermione Granger',
-        img_url: 'https://pixabay.com/en/handwriting-s%C3%BCtterlin-vintage-1362879/'
       },
 
       22: {
         id: 22,
         email: 'rweasley@hogwarts.com',
         display_name: 'Ron Weasley',
-        img_url: 'https://pixabay.com/en/harry-potter-gryffindor-2240526/'
       }
     },
 
