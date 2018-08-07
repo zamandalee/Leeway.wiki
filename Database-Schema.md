@@ -11,12 +11,11 @@
 | ```id```              | integer   | not null, primary key     |
 | ```email```           | string    | not null, indexed, unique |
 | ```display_name```    | string    | not null                  |
-| ```img_url```         | string    | not null                  |
 | ```password_digest``` | string    | not null                  |
 | ```session_token```   | string    | not null, indexed, unique |
 - index on ```email```, ```unique: true```
 - index on ```session_token```, ```unique: true```
-- TBD: if AWS will host profile pictures, img_url unnecessary
+- AWS will host profile pictures, so ```img_url``` unnecessary
 
 
 ## ```permissions``` (joins)
@@ -27,6 +26,7 @@
 | ```channel_id```  | integer   | not null              |
 - ```user_id``` references ```users``` (belongs_to :user)
 - ```channel_id``` references ```channels``` (belongs_to :channel)
+- index on ```:channel_id```
 - index on ```[:user_id, :channel_id], unique: true```
 
 ## ```channels```
@@ -49,6 +49,7 @@
 - ```user_id``` references ```users``` (```belongs_to :user```)
 - ```direct_message_id``` references ```direct_messages``` (```belongs_to :direct_messages```)
 - index on ```[:user_id, :direct_message_id], unique: true```
+- index on ```:direct_message_id```
 
 ## ```direct_messages```
 |    Column Name    | Data Type | Details               |
