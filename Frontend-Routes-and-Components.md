@@ -14,8 +14,8 @@ The following routes, defined in ```App```, will render components between ```Na
 - ```/signup```
   - ```SessionForm```
 - ```/workspace```
-  - ```#general channel```
-- ```/channels```
+  - ```#general channel```, with ```ChannelIndex``` and ```DirectMessageIndex``` in sidebar
+- ```/channels/new```
   - ```ChannelForm``` and ```ChannelIndex```
 - ```/channels/:id```
   - channel show page
