@@ -6,25 +6,25 @@
       2: {
         id: 2,
         email: 'apwb@dumbledore.com',
-        display_name: 'Albus Dumbledore',
+        displayName: 'Albus Dumbledore',
       },
 
       17: {
         id: 17,
         email: 'hpotter@hogwarts.com',
-        display_name: 'Harry Potter',
+        displayName: 'Harry Potter',
       },
 
       20: {
         id: 20,
         email: 'hgranger@hogwarts.com',
-        display_name: 'Hermione Granger',
+        displayName: 'Hermione Granger',
       },
 
       22: {
         id: 22,
         email: 'rweasley@hogwarts.com',
-        display_name: 'Ron Weasley',
+        displayName: 'Ron Weasley',
       }
     },
 
@@ -45,14 +45,14 @@
     permissions: {
       11: {
         id: 11,
-        user_id: 3,
-        channel_id: 12
+        userId: 3,
+        channelId: 12
       },
 
       30: {
         id: 30,
-        user_id: 17,
-        channel_id: 11
+        userId: 17,
+        channelId: 11
       }
     },
 
@@ -69,14 +69,14 @@
     memberships: {
       30: {
         id: 30,
-        user_id: 55,
-        direct_message_id: 56
+        userId: 55,
+        directMessageId: 56
       },
 
       63: {
         id: 63,
-        user_id: 17,
-        direct_message_id: 98
+        userId: 17,
+        directMessageId: 98
       }
     },
 
@@ -84,15 +84,15 @@
       101: {
         id: 101,
         body: 'Practice @ 6am tmr',
-        user_id: 35,
-        chat_id: 33
+        userId: 35,
+        chatId: 33
       },
 
       102: {
         id: 102,
         body: 'Seriously, that early?!',
-        user_id: 17,
-        chat_id: 33
+        userId: 17,
+        chatId: 33
       }
     }
   },
