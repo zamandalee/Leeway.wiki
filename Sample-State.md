@@ -84,14 +84,14 @@
       101: {
         id: 101,
         body: 'Practice @ 6am tmr',
-        userId: 35,
+        authorId: 35,
         chatId: 33
       },
 
       102: {
         id: 102,
         body: 'Seriously, that early?!',
-        userId: 17,
+        authorId: 17,
         chatId: 33
       }
     }
