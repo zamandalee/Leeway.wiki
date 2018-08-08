@@ -20,6 +20,6 @@ The following routes, defined in ```App```, will render components between ```Na
 - ```/channels/:id```
   - channel show page
 - ```/directmessages/new```
-  - ```DirectMessageForm```
+  - ```DirectMessageForm``` and UsersIndex
 - ```/directmessages/:id```
   - directmessages show page
