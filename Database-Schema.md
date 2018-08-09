@@ -61,16 +61,17 @@
 
 
 ## ```messages```
-| Column Name | Data Type  | Details                        |
-|:-----------:|------------|--------------------------------|
-| id          | integer    | not null, primary key          |
-| body        | text       | not null                       |
-| author_id   | integer    | not null, indexed, foreign key |
-| messageable | references | not null, indexed, polymorphic |
+|    Column Name   | Data Type | Details                        |
+|:----------------:|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| body             | text      | not null                       |
+| author_id        | integer   | not null, indexed, foreign key |
+| messageable_type | string    | not null                       |
+| messageable_id   | integer   | not null, foreign key          |
 - ```author_id``` references ```users``` (belongs_to :user)
 - ```belongs_to messageable, polymorphic: true```
-  - ```messageable_type``` is of type string, either "channel" or "direct message"
-  - ```messageable_id``` is a foreign key, referencing a ```channel``` or ```direct_message```
+  - ```messageable_type``` is either "channel" or "direct message"
+  - ```messageable_id``` references a ```channel``` or ```direct_message```
 
 ## included in all tables
 |    Column Name    | Data Type | Details  |
