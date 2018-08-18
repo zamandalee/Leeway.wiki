@@ -42,44 +42,6 @@
       }
     },
 
-    permissions: {
-      11: {
-        id: 11,
-        userId: 3,
-        channelId: 12
-      },
-
-      30: {
-        id: 30,
-        userId: 17,
-        channelId: 11
-      }
-    },
-
-    direct_messages: {
-      56: {
-        id: 56
-      },
-
-      94: {
-        id: 94
-      }
-    },
-
-    memberships: {
-      30: {
-        id: 30,
-        userId: 55,
-        directMessageId: 56
-      },
-
-      63: {
-        id: 63,
-        userId: 17,
-        directMessageId: 98
-      }
-    },
-
     messages: {
       101: {
         id: 101,
@@ -97,15 +59,13 @@
     }
   },
 
-  ui: {
-    loading: true/false
-  },
-
   errors: {
-    login: ["Incorrect username/password combination"],
-    channelForm: ["Channel title cannot be blank"],
+    session: ["Incorrect username/password combination"]
   },
 
-  session: { currentUserId: 11 }
+  session: { 
+    currentUserId: 11,
+    selectedChannelId: 2
+  }
 }
 ```
