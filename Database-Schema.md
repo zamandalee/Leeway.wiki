@@ -35,28 +35,9 @@
 | ```id```          | integer   | not null, primary key |
 | ```title```       | string    | not null              |
 | ```private```     | boolean   | not null              |
+| ```is_dm```       | boolean   | not null              |
 - ```has_many :permissions```
 - ```has_many :permitted_users, through: permissions, source: user```
-- ```has_many :messages, as: :messageable```
-
-
-## ```memberships```
-|       Column Name       | Data Type | Details               |
-|:-----------------------:|-----------|-----------------------|
-| ```id```                | integer   | not null, primary key |
-| ```user_id```           | integer   | not null              |
-| ```direct_message_id``` | integer   | not null              |
-- ```user_id``` references ```users``` (```belongs_to :user```)
-- ```direct_message_id``` references ```direct_messages``` (```belongs_to :direct_messages```)
-- index on ```[:user_id, :direct_message_id], unique: true```
-- index on ```:direct_message_id```
-
-## ```direct_messages```
-|    Column Name    | Data Type | Details               |
-|:-----------------:|-----------|-----------------------|
-| ```id```          | integer   | not null, primary key |
-- ```has_many :memberships```
-- ```has_many :users, through: :memberships, source: :user```
 - ```has_many :messages, as: :messageable```
 
 
@@ -70,8 +51,8 @@
 | messageable_id   | integer   | not null, foreign key          |
 - ```author_id``` references ```users``` (belongs_to :user)
 - ```belongs_to messageable, polymorphic: true```
-  - ```messageable_type``` is either "channel" or "direct message"
-  - ```messageable_id``` references a ```channel``` or ```direct_message```
+  - ```messageable_type``` is "channel"
+  - ```messageable_id``` references a ```channel```
 
 ## included in all tables
 |    Column Name    | Data Type | Details  |
